@@ -3,7 +3,7 @@ module github.com/macsnoeren/juiceshop-ctf
 go 1.26.0
 
 require (
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 	modernc.org/sqlite v1.63.0
 )
 
