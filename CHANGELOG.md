@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.2.2
+
+**Update**
+- Bump modernc.org/sqlite from 1.62.0 to 1.63.0
+- Bump debian from `a72b443` to `8aa5a7b` in /deploy/vm
+
 ## 1.2.1
 
 **Security**
