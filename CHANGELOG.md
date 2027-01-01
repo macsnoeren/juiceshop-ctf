@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+**Security**
+- Built with Go 1.27.5, which fixes five high-severity vulnerabilities in the
+  Go standard library that 1.27.4 left in both binaries.
+
 ## 1.2.0
 
 The first refactored version of the OWASP Juice Shop CTF approach. Improved
