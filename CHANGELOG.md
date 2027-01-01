@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.2.1
+
 **Security**
 - Built with Go 1.27.5, which fixes five high-severity vulnerabilities in the
   Go standard library that 1.27.4 left in both binaries.
